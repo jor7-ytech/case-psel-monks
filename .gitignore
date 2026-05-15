@@ -1,0 +1,77 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+media_agent.egg-info/
+dist/
+build/
+.eggs/
+*.so
+
+# Environment and secrets
+.env
+*.env
+*.json
+*.pem
+*.key
+*.p12
+*.credentials
+application_default_credentials.json
+gcloud/
+
+# Google Cloud
+.config/gcloud/
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.benchmarks/
+
+# Internal tooling - not part of the public deliverable
+_bmad/
+_bmad-output/
+.agents/
+.claude/
+docs/superpowers/
+
+# PDF case document
+*.pdf
+
+# Streamlit
+.streamlit/
+
+# Data and model artifacts (AI-specific)
+data/
+models/
+*.csv
+*.parquet
+*.pt
+*.bin
+*.h5
+*.safetensors
+*.onnx
+*.pkl
+*.joblib
+notebooks/
+
+# Logs
+*.log
